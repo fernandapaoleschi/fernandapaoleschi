@@ -46,18 +46,20 @@ Aqui no GitHub, compartilho meus estudos, exercícios e projetos, sempre com foc
 ---
 
 ## 📊 Estatísticas do GitHub
+<table>
+<tr>
+<td width="50%">
 
-<p align="left">
-  <img 
-    height="180em" 
-    src="https://github-readme-stats-sigma-five.vercel.app/api?username=fernandapaoleschi&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&locale=pt-br"
-  />
-  
-  <img 
-    height="180em" 
-    src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=fernandapaoleschi&theme=tokyonight&layout=compact&langs_count=8"
-  />
-</p>
+<img src="https://github-readme-stats-sigma-five.vercel.app/api?username=fernandapaoleschi&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&locale=pt-br" />
+
+</td>
+<td width="50%">
+
+<img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=fernandapaoleschi&theme=tokyonight&layout=compact&langs_count=8" />
+
+</td>
+</tr>
+</table>
 
 ---
 
