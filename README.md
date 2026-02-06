@@ -2,12 +2,16 @@
 
 **`Estudante de Engenharia | Desenvolvedora em formação`**
 
-Me chamo Fernanda Paoleschi, tenho 23 anos e sou estudante de Engenharia Eletrônica na UPE (POLI).
+Me chamo Fernanda Paoleschi, tenho 23 anos e sou estudante de Engenharia Eletrônica na UPE (POLI).  
 Sou apaixonada por tecnologia, aprendizado contínuo e projetos multidisciplinares.
 
 Atualmente, estudo desenvolvimento Full Stack com JavaScript, participo de projetos acadêmicos e desenvolvo projetos práticos para consolidar conceitos de programação, lógica, estruturas de dados e POO.
 
 Aqui no GitHub, compartilho meus estudos, exercícios e projetos, sempre com foco em evolução técnica e boas práticas 🚀
+
+---
+
+## ⭐ GitHub
 
 <p align="left">
     <a href="https://github.com/fernandapaoleschi?tab=repositories">
@@ -28,77 +32,49 @@ Aqui no GitHub, compartilho meus estudos, exercícios e projetos, sempre com foc
 
 ---
 
-### 🤖 Linguagens e Tecnologias
+## 🤖 Linguagens e Tecnologias
 
-<img 
-    align="left" 
-    alt="JavaScript"
-    title="JavaScript" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="TypeScript"
-    title="TypeScript" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="Node.js"
-    title="Node.js" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="React"
-    title="React" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="Python"
-    title="Python" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="Git"
-    title="Git" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" 
-/>
-
-<br/>
-<br/>
+<p align="left">
+<img width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" />
+<img width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" />
+<img width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" />
+<img width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" />
+<img width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" />
+<img width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" />
+</p>
 
 ---
 
-### 📊 Estatísticas do GitHub
+## 📊 Estatísticas do GitHub
 
-<p>
+<p align="left">
   <img 
-    align="left" 
-    alt="GitHub Stats" 
-    height="200" 
-    style="padding-right: 10px;" 
-    src="https://github-readme-stats.vercel.app/api?username=fernandapaoleschi&show_icons=true&theme=tokyonight&include_all_commits=true&locale=pt-br" 
+    height="180em" 
+    src="https://github-readme-stats-sigma-five.vercel.app/api?username=fernandapaoleschi&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&locale=pt-br"
   />
-
+  
   <img 
-    align="left" 
-    alt="Linguagens mais usadas" 
-    height="200" 
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=fernandapaoleschi&theme=tokyonight&layout=compact&custom_title=Tecnologias&langs_count=8" 
+    height="180em" 
+    src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=fernandapaoleschi&theme=tokyonight&layout=compact&langs_count=8"
   />
 </p>
+
+---
+
+## 🚀 Atualmente estudando
+
+- Desenvolvimento Full Stack  
+- Boas práticas de código  
+- Estruturas de dados  
+- Programação orientada a objetos  
+- Projetos práticos com JavaScript e TypeScript  
+
+---
+
+## 📫 Onde me encontrar
+
+- LinkedIn: https://www.linkedin.com/in/fernanda-paoleschi/
+
+---
+
+⭐ *Sempre em busca de evolução e novos desafios!*
