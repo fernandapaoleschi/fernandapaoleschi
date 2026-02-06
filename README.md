@@ -2,10 +2,10 @@
 
 **`Estudante de Engenharia | Desenvolvedora em formação`**
 
-Me chamo Fernanda Paoleschi, tenho 22 anos e sou estudante de **Engenharia Eletrônica na UPE (POLI)**.  
+Me chamo Fernanda Paoleschi, tenho 22 anos e sou estudante de Engenharia Eletrônica na UPE (POLI).
 Sou apaixonada por tecnologia, aprendizado contínuo e projetos multidisciplinares.
 
-Atualmente, estudo **desenvolvimento Full Stack com JavaScript**, participo de projetos acadêmicos e de extensão — como o **Delta V**, na área de **Visão Computacional** — e desenvolvo projetos práticos para consolidar conceitos de **programação, lógica, estruturas de dados e POO**.
+Atualmente, estudo desenvolvimento Full Stack com JavaScript, participo de projetos acadêmicos e desenvolvo projetos práticos para consolidar conceitos de programação, lógica, estruturas de dados e POO.
 
 Aqui no GitHub, compartilho meus estudos, exercícios e projetos, sempre com foco em evolução técnica e boas práticas 🚀
 
