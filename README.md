@@ -1,18 +1,17 @@
 # 👩🏻‍💻 Fernanda Paoleschi (Nanda)
-
+ 
 **`Estudante de Engenharia | Desenvolvedora em formação`**
-
-Me chamo Fernanda Paoleschi, tenho 23 anos e sou estudante de Engenharia Eletrônica na UPE (POLI).  
+ 
+Me chamo Fernanda Paoleschi, tenho 23 anos e sou estudante de Engenharia Eletrônica na UPE (POLI).
 Sou apaixonada por tecnologia, aprendizado contínuo e projetos multidisciplinares.
 
-Atualmente, estudo desenvolvimento Full Stack com JavaScript, participo de projetos acadêmicos e desenvolvo projetos práticos para consolidar conceitos de programação, lógica, estruturas de dados e POO.
+Atualmente, faço parte da Apple Developer Academy 🍎, onde desenvolvo projetos em equipe e aprofundo meus conhecimentos em desenvolvimento de apps, design e inovação. Paralelamente, estudo desenvolvimento Full Stack com JavaScript, participo de projetos acadêmicos e desenvolvo projetos práticos para consolidar conceitos de programação, lógica, estruturas de dados e POO.
 
 Aqui no GitHub, compartilho meus estudos, exercícios e projetos, sempre com foco em evolução técnica e boas práticas 🚀
-
 ---
-
+ 
 ## ⭐ GitHub
-
+ 
 <p align="left">
     <a href="https://github.com/fernandapaoleschi?tab=repositories">
         <img 
@@ -29,12 +28,12 @@ Aqui no GitHub, compartilho meus estudos, exercícios e projetos, sempre com foc
         />
     </a>
 </p>
-
 ---
-
+ 
 ## 🤖 Linguagens e Tecnologias
-
+ 
 <p align="left">
+<img width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/swift/swift-original.svg" />
 <img width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" />
 <img width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" />
 <img width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" />
@@ -42,41 +41,30 @@ Aqui no GitHub, compartilho meus estudos, exercícios e projetos, sempre com foc
 <img width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" />
 <img width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" />
 </p>
-
 ---
-
+ 
 ## 📊 Estatísticas do GitHub
-<table>
-<tr>
-<td width="50%">
+ 
 
-<img src="https://github-readme-stats-sigma-five.vercel.app/api?username=fernandapaoleschi&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&locale=pt-br" />
-
-</td>
-<td width="50%">
-
-<img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=fernandapaoleschi&theme=tokyonight&layout=compact&langs_count=8" />
-
-</td>
-</tr>
-</table>
-
----
-
+<p align="center">
+<img src="https://streak-stats.demolab.com/?user=fernandapaoleschi&theme=tokyonight&locale=pt_BR" alt="Sequência de contribuições" />
+</p>
+ 
 ## 🚀 Atualmente estudando
-
+ 
 - Desenvolvimento Full Stack  
 - Boas práticas de código  
 - Estruturas de dados  
 - Programação orientada a objetos  
 - Projetos práticos com JavaScript e TypeScript  
-
 ---
-
+ 
 ## 📫 Onde me encontrar
-
+ 
 - LinkedIn: https://www.linkedin.com/in/fernanda-paoleschi/
-
 ---
-
+ 
 ⭐ *Sempre em busca de evolução e novos desafios!*
+ 
+
+
